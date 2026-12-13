@@ -1,7 +1,7 @@
 # Klasifikasi Degradasi Mangrove Teluk Kendari
 
 Proyek final (UAS) mata kuliah Kecerdasan Buatan (EEA63032), Universitas Halu Oleo.
-Pengembang: **[Nama] ([NIM])**
+Pengembang: **Yasni Rezky Fitri Azhara - E1E125104**
 
 Sistem klasifikasi tingkat degradasi mangrove di Teluk Kendari, Sulawesi Tenggara, dari citra Sentinel-2,
 dengan rekomendasi rehabilitasi berbasis Forward Chaining dan Certainty Factor (CF).
@@ -108,7 +108,7 @@ untuk disimpulkan lebih jauh.
 - Penyusunan kode notebook analisis (pembersihan data, pelatihan Extra Trees dan Logistic Regression,
   evaluasi, Forward Chaining + Certainty Factor, visualisasi).
 - Penyusunan kode aplikasi Gradio.
-- Saran struktur repositori, penjelasan konsep, dan draf teks.
+- Saran struktur repositori.
 
 **Bagian yang saya kerjakan sendiri:**
 - Memilih topik dan lokasi penelitian.
